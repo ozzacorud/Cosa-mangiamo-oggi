@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "Cosa Mangiamo Oggi",
+    "slug": "cosa-mangiamo-oggi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2EA169"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourcompany.cosamangiamooggi",
+      "infoPlist": {
+        "NSCameraUsageDescription": "L'app ha bisogno della fotocamera per scansionare i codici a barre dei prodotti",
+        "NSPhotoLibraryUsageDescription": "L'app ha bisogno di accedere alle foto per salvare immagini delle ricette"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2EA169"
+      },
+      "package": "com.yourcompany.cosamangiamooggi",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-barcode-scanner",
+        {
+          "cameraPermission": "Permetti all'app di usare la fotocamera per scansionare codici a barre"
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#2EA169"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id"
+      }
+    }
+  }
+}
